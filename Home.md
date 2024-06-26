@@ -36,7 +36,3 @@ This WhatsApp clone project provides a comprehensive chat application with vario
 6. **Message Display:**
    - View the last 30 messages.
    - See user online/offline status.
-
-[AWS DEPLOYMENT INTRODUCTION]
-
-[TECHNOLOGY QNA]
